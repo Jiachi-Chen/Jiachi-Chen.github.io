@@ -4,7 +4,7 @@
     "year": "2026",
     "type": "J",
     "title": "When Source Code Misleads: Detecting Compiler Version Risks in Smart Contracts",
-    "html": "<li id=\"pub-J45\" data-type=\"J\" data-year=\"2026\"><span class=\"publication-number journal\">[J45]</span><div class=\"publication-content\"><span class=\"pub-title\">When Source Code Misleads: Detecting Compiler Version Risks in Smart Contracts</span> <br>\n        Zhifan Ye, <u>Jiachi Chen</u>, Zhongxin Liu, Chong Chen, Xiapu Luo, Ting Chen, Difan Xie, and Xiaohu Yang<br>\n        <span class=\"pub-venue\"><cite>Blockchain: Research and Applications (BCRA'26)</cite></span>\n      </div></li>",
+    "html": "<li id=\"pub-J45\" data-type=\"J\" data-year=\"2026\"><span class=\"publication-number journal\">[J45]</span><div class=\"publication-content\"><span class=\"pub-title\">When Source Code Misleads: Detecting Compiler Version Risks in Smart Contracts</span> <br>\n        Zhifan Ye, <u>Jiachi Chen*</u>, Zhongxin Liu*, Chong Chen, Xiapu Luo, Ting Chen, Difan Xie, and Xiaohu Yang<br>\n        <span class=\"pub-venue\"><cite>Blockchain: Research and Applications (BCRA'26)</cite></span>\n      </div></li>",
     "venue": "Blockchain: Research and Applications (BCRA'26)"
   },
   {
